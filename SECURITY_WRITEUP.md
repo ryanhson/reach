@@ -134,7 +134,7 @@ Patched image on `localhost:3208`:
 
 - **Hosted URL:** `https://reach-ryanhenderson.fly.dev/` (Fly.io, region iad)
 - **Date/time PoC verified:** 2026-12-13 (local Docker, original vs. patched)
-- **Commit hash of the patch:** _`<fill in after the patch commit>`_
+- **Commit hash of the patch:** `5b0fa94`
   (repo: `https://github.com/ryanhson/reach`)
 
 ### Optional hardening (beyond the required fix)
